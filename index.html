@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diana's Daily Tap</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #293735;
+  background:
+    radial-gradient(circle at 90% 5%, rgba(71,184,181,.20), transparent 28%),
+    radial-gradient(circle at 5% 85%, rgba(224,141,168,.18), transparent 30%),
+    #faf8f3;
+}
+
+.container {
+  max-width: 620px;
+  margin: auto;
+  padding: 42px 19px 60px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.star {
+  font-size: 25px;
+  color: #377f7a;
+  margin-bottom: 8px;
+}
+
+h1 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: 35px;
+  font-weight: 500;
+  letter-spacing: .5px;
+  color: #285f5b;
+}
+
+.subtitle {
+  color: #7c8582;
+  margin-top: 7px;
+  font-size: 14px;
+  font-style: italic;
+}
+
+.date {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 7px 13px;
+  background: rgba(255,255,255,.72);
+  border-radius: 30px;
+  font-size: 12px;
+  color: #73807d;
+}
+
+.card {
+  background: rgba(255,255,255,.91);
+  border-radius: 22px;
+  padding: 22px;
+  margin-bottom: 17px;
+  box-shadow: 0 8px 28px rgba(40,65,61,.075);
+}
+
+.label {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.icon {
+  font-size: 23px;
+  margin-bottom: 8px;
+}
+
+.main {
+  font-family: Georgia, serif;
+  font-size: 21px;
+  line-height: 1.4;
+  color: #283835;
+}
+
+.explain {
+  margin-top: 8px;
+  color: #6c7774;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.word { border-left: 5px solid #77bdb7; }
+.word .label { color: #277a74; }
+
+.learn { border-left: 5px solid #a3b9d0; }
+.learn .label { color: #58738d; }
+
+.write { border-left: 5px solid #dfa3b7; }
+.write .label { color: #ad637c; }
+
+.do { border-left: 5px solid #d7c094; }
+.do .label { color: #8d7244; }
+
+.question { border-left: 5px solid #c2acd0; }
+.question .label { color: #80688e; }
+
+.wild { border-left: 5px solid #83aaa4; }
+.wild .label { color: #4e7771; }
+
+.footer {
+  text-align: center;
+  color: #959c99;
+  font-size: 12px;
+  margin-top: 30px;
+  line-height: 1.7;
+}
+
+button {
+  margin-top: 14px;
+  border: 0;
+  border-radius: 30px;
+  padding: 10px 16px;
+  background: #edf5f3;
+  color: #39736e;
+  font-weight: 650;
+  cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+  <div class="star">✦</div>
+  <h1>Diana's Daily Tap</h1>
+  <div class="subtitle">Something to notice, learn, make or wonder about.</div>
+  <div class="date" id="date"></div>
+</div>
+
+<div class="card word">
+  <div class="icon">𓂃</div>
+  <div class="label">A Word Worth Knowing</div>
+  <div class="main" id="word"></div>
+  <div class="explain" id="meaning"></div>
+</div>
+
+<div class="card learn">
+  <div class="icon">◌</div>
+  <div class="label">Learn Something Weird</div>
+  <div class="main" id="fact"></div>
+</div>
+
+<div class="card write">
+  <div class="icon">✎</div>
+  <div class="label">Writing Spark</div>
+  <div class="main" id="prompt"></div>
+</div>
+
+<div class="card do">
+  <div class="icon">☀</div>
+  <div class="label">Do Something Today</div>
+  <div class="main" id="action"></div>
+</div>
+
+<div class="card question">
+  <div class="icon">◇</div>
+  <div class="label">Question of the Day</div>
+  <div class="main" id="question"></div>
+</div>
+
+<div class="card wild">
+  <div class="icon">✦</div>
+  <div class="label">Wildcard</div>
+  <div class="main" id="wildcard"></div>
+  <button onclick="anotherWildcard()">Give me another</button>
+</div>
+
+<div class="footer">
+  Pay attention.<br>
+  There's usually something interesting hiding in an ordinary day.
+</div>
+
+</div>
+
+<script>
+
+const words = [
+ {w:"Liminal",m:"From Latin limen, 'threshold.' Existing at the boundary between one place, state or stage and another."},
+ {w:"Saudade",m:"A Portuguese word for a deep, bittersweet longing for someone or something absent."},
+ {w:"Petrichor",m:"The distinctive earthy smell that rises when rain falls on dry ground."},
+ {w:"Sonder",m:"The realization that every stranger you pass has an inner life as complex as your own."},
+ {w:"Apricity",m:"An old word for the warmth of the sun in winter."},
+ {w:"Palimpsest",m:"Something reused or altered while still carrying visible traces of what existed before."},
+ {w:"Numinous",m:"Having a mysterious, spiritual quality that inspires awe."},
+ {w:"Susurrus",m:"A whispering or rustling sound — from Latin susurrare, 'to whisper.'"},
+ {w:"Fernweh",m:"A German word describing an ache or longing for faraway places."},
+ {w:"Ephemeral",m:"Existing for only a very short time. From Greek ephēmeros: 'lasting only a day.'"},
+ {w:"Atavistic",m:"Relating to something ancient or ancestral suddenly reappearing."},
+ {w:"Ineffable",m:"Too powerful, strange or beautiful to be adequately expressed in words."}
+];
+
+const facts = [
+ "Octopuses have three hearts and blue blood.",
+ "The atoms in your body were forged through processes that occurred in stars and stellar explosions long before Earth existed.",
+ "A smell can trigger unusually vivid memories because olfactory pathways connect closely with brain regions involved in emotion and memory.",
+ "Crows can recognize individual human faces and remember them for years.",
+ "A day on Venus lasts longer than a year on Venus.",
+ "Trees can exchange nutrients and chemical signals through underground fungal networks associated with their roots.",
+ "Your skeleton is living tissue and is continually being broken down and rebuilt.",
+ "Honey can remain edible for extraordinarily long periods when properly sealed because its chemistry makes microbial growth difficult.",
+ "Some sea slugs can incorporate chloroplasts from algae they eat and temporarily use them inside their own bodies.",
+ "The human brain consumes roughly one fifth of the body's energy despite representing only a small fraction of body mass.",
+ "Cleopatra lived closer in time to the Moon landing than to the construction of the Great Pyramid of Giza.",
+ "The Moon is slowly moving away from Earth by a few centimetres each year."
+];
+
+const prompts = [
+ "Write about a house that remembers everyone who has ever lived inside it.",
+ "Describe someone entirely through the things they leave on the kitchen counter.",
+ "Write about a smell that belongs to a place you can no longer return to.",
+ "Begin: 'Nobody in the family agrees about what happened that summer.'",
+ "Write about hunger without mentioning food.",
+ "Describe a woman realizing she has become someone her younger self would not recognize.",
+ "Write about an ordinary object that survives three generations of a family.",
+ "Begin with someone hearing their name spoken in an empty room.",
+ "Write about motherhood as if it were a country someone immigrated to.",
+ "Describe grief without using the words grief, death, loss, sad or missing.",
+ "Write about the exact moment a childhood memory becomes unreliable.",
+ "Begin: 'The first lie my mother ever told me was beautiful.'"
+];
+
+const actions = [
+ "Make a coffee and drink at least half of it somewhere other than where you normally sit.",
+ "Go outside for ten minutes without needing the walk to accomplish anything.",
+ "Read five pages of something you actually want to read.",
+ "Take one photograph of something ordinary that looks beautiful today.",
+ "Put on a song you haven't deliberately listened to in years.",
+ "Write one paragraph. It doesn't have to become anything.",
+ "Spend ten minutes doing something with absolutely no productive value.",
+ "Learn the name of something you've seen a hundred times but never identified.",
+ "Leave your phone somewhere else for fifteen minutes.",
+ "Make something with your hands today.",
+ "Go somewhere by a slightly different route.",
+ "Notice the sky before the day is over."
+];
+
+const questions = [
+ "What part of your life would surprise the person you were ten years ago?",
+ "Which memory of yours feels more like a dream than something that actually happened?",
+ "What have you changed your mind about in the last five years?",
+ "What ordinary thing from your childhood would you give anything to experience once more?",
+ "When do you feel most like yourself?",
+ "What are you currently becoming better at without noticing?",
+ "What do you hope never becomes ordinary to you?",
+ "What did you once think adulthood would feel like?",
+ "Which version of yourself do you understand differently now?",
+ "What is something you inherited that isn't an object?",
+ "What are you keeping simply because you've always kept it?",
+ "If today became a memory you kept forever, what detail would you want to remember?"
+];
+
+const wildcards = [
+ "Find the oldest photograph on your phone that you haven't looked at recently.",
+ "Look up the etymology of a word you use all the time.",
+ "Take a picture from exactly where you're sitting.",
+ "Listen to a song you loved when you were seventeen.",
+ "Write down one sentence you overhear today.",
+ "Find out what phase the Moon is in tonight.",
+ "Take a photograph of something that won't exist exactly like this a year from now.",
+ "Learn one completely useless fact.",
+ "Write three sentences beginning with 'I remember…'",
+ "Look closely at something you've stopped noticing.",
+ "Put on headphones and listen to one entire song without doing anything else.",
+ "Open a book to a random page and keep the first sentence that catches you."
+];
+
+const now = new Date();
+
+document.getElementById("date").textContent =
+ now.toLocaleDateString("en-CA", {
+  weekday:"long",
+  month:"long",
+  day:"numeric"
+ });
+
+const start = new Date(now.getFullYear(),0,0);
+const day = Math.floor((now-start)/(1000*60*60*24));
+
+const word = words[day % words.length];
+
+document.getElementById("word").textContent = word.w;
+document.getElementById("meaning").textContent = word.m;
+
+document.getElementById("fact").textContent =
+ facts[(day+2)%facts.length];
+
+document.getElementById("prompt").textContent =
+ prompts[(day+4)%prompts.length];
+
+document.getElementById("action").textContent =
+ actions[(day+6)%actions.length];
+
+document.getElementById("question").textContent =
+ questions[(day+8)%questions.length];
+
+let wildIndex = (day+10)%wildcards.length;
+
+function showWildcard(){
+ document.getElementById("wildcard").textContent =
+ wildcards[wildIndex];
+}
+
+function anotherWildcard(){
+ wildIndex = (wildIndex+1)%wildcards.length;
+ showWildcard();
+}
+
+showWildcard();
+
+</script>
+</body>
+</html>
