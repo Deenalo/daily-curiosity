@@ -12,28 +12,28 @@ body {
   margin: 0;
   min-height: 100vh;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  color: #293735;
+  color: #dce7e5;
   background:
-    radial-gradient(circle at 90% 5%, rgba(71,184,181,.20), transparent 28%),
-    radial-gradient(circle at 5% 85%, rgba(224,141,168,.18), transparent 30%),
-    #faf8f3;
+    radial-gradient(circle at 88% 3%, rgba(32, 143, 135, .22), transparent 28%),
+    radial-gradient(circle at 8% 90%, rgba(177, 82, 116, .18), transparent 30%),
+    #101512;
 }
 
 .container {
   max-width: 620px;
   margin: auto;
-  padding: 42px 19px 60px;
+  padding: 44px 18px 64px;
 }
 
 .header {
   text-align: center;
-  margin-bottom: 30px;
+  margin-bottom: 32px;
 }
 
 .star {
   font-size: 25px;
-  color: #377f7a;
-  margin-bottom: 8px;
+  color: #7fd7d0;
+  margin-bottom: 9px;
 }
 
 h1 {
@@ -42,12 +42,12 @@ h1 {
   font-size: 35px;
   font-weight: 500;
   letter-spacing: .5px;
-  color: #285f5b;
+  color: #9de0db;
 }
 
 .subtitle {
-  color: #7c8582;
-  margin-top: 7px;
+  color: #9da7a4;
+  margin-top: 8px;
   font-size: 14px;
   font-style: italic;
 }
@@ -56,24 +56,25 @@ h1 {
   display: inline-block;
   margin-top: 15px;
   padding: 7px 13px;
-  background: rgba(255,255,255,.72);
+  background: rgba(255,255,255,.035);
   border-radius: 30px;
   font-size: 12px;
-  color: #73807d;
+  color: #aeb7b4;
 }
 
 .card {
-  background: rgba(255,255,255,.91);
+  background: rgba(28, 31, 29, .96);
+  border: 1px solid rgba(255,255,255,.06);
   border-radius: 22px;
-  padding: 22px;
-  margin-bottom: 17px;
-  box-shadow: 0 8px 28px rgba(40,65,61,.075);
+  padding: 24px;
+  margin-bottom: 18px;
+  box-shadow: 0 10px 28px rgba(0,0,0,.24);
 }
 
 .label {
   font-size: 11px;
   font-weight: 800;
-  letter-spacing: 1.3px;
+  letter-spacing: 1.35px;
   text-transform: uppercase;
   margin-bottom: 10px;
 }
@@ -85,51 +86,51 @@ h1 {
 
 .main {
   font-family: Georgia, serif;
-  font-size: 21px;
-  line-height: 1.4;
-  color: #283835;
+  font-size: 22px;
+  line-height: 1.45;
+  color: #e3ecea;
 }
 
 .explain {
-  margin-top: 8px;
-  color: #6c7774;
-  font-size: 14px;
-  line-height: 1.55;
+  margin-top: 9px;
+  color: #aeb8b5;
+  font-size: 15px;
+  line-height: 1.6;
 }
 
-.word { border-left: 5px solid #77bdb7; }
-.word .label { color: #277a74; }
+.word { border-left: 5px solid #2f9e94; }
+.word .label { color: #7ed4cd; }
 
-.learn { border-left: 5px solid #a3b9d0; }
-.learn .label { color: #58738d; }
+.learn { border-left: 5px solid #4a759f; }
+.learn .label { color: #9ebcda; }
 
-.write { border-left: 5px solid #dfa3b7; }
-.write .label { color: #ad637c; }
+.write { border-left: 5px solid #a44f70; }
+.write .label { color: #e69ab5; }
 
-.do { border-left: 5px solid #d7c094; }
-.do .label { color: #8d7244; }
+.do { border-left: 5px solid #987229; }
+.do .label { color: #d7ba7a; }
 
-.question { border-left: 5px solid #c2acd0; }
-.question .label { color: #80688e; }
+.question { border-left: 5px solid #745184; }
+.question .label { color: #c9a6d5; }
 
-.wild { border-left: 5px solid #83aaa4; }
-.wild .label { color: #4e7771; }
+.wild { border-left: 5px solid #4f8179; }
+.wild .label { color: #9acbc4; }
 
 .footer {
   text-align: center;
-  color: #959c99;
+  color: #828b88;
   font-size: 12px;
-  margin-top: 30px;
+  margin-top: 32px;
   line-height: 1.7;
 }
 
 button {
-  margin-top: 14px;
-  border: 0;
+  margin-top: 15px;
+  border: 1px solid rgba(126, 212, 205, .18);
   border-radius: 30px;
   padding: 10px 16px;
-  background: #edf5f3;
-  color: #39736e;
+  background: rgba(47,158,148,.10);
+  color: #9de0db;
   font-weight: 650;
   cursor: pointer;
 }
@@ -137,7 +138,6 @@ button {
 </head>
 
 <body>
-
 <div class="container">
 
 <div class="header">
@@ -148,7 +148,7 @@ button {
 </div>
 
 <div class="card word">
-  <div class="icon">𓂃</div>
+  <div class="icon">〰</div>
   <div class="label">A Word Worth Knowing</div>
   <div class="main" id="word"></div>
   <div class="explain" id="meaning"></div>
@@ -193,140 +193,668 @@ button {
 </div>
 
 <script>
-
 const words = [
- {w:"Liminal",m:"From Latin limen, 'threshold.' Existing at the boundary between one place, state or stage and another."},
- {w:"Saudade",m:"A Portuguese word for a deep, bittersweet longing for someone or something absent."},
- {w:"Petrichor",m:"The distinctive earthy smell that rises when rain falls on dry ground."},
- {w:"Sonder",m:"The realization that every stranger you pass has an inner life as complex as your own."},
- {w:"Apricity",m:"An old word for the warmth of the sun in winter."},
- {w:"Palimpsest",m:"Something reused or altered while still carrying visible traces of what existed before."},
- {w:"Numinous",m:"Having a mysterious, spiritual quality that inspires awe."},
- {w:"Susurrus",m:"A whispering or rustling sound — from Latin susurrare, 'to whisper.'"},
- {w:"Fernweh",m:"A German word describing an ache or longing for faraway places."},
- {w:"Ephemeral",m:"Existing for only a very short time. From Greek ephēmeros: 'lasting only a day.'"},
- {w:"Atavistic",m:"Relating to something ancient or ancestral suddenly reappearing."},
- {w:"Ineffable",m:"Too powerful, strange or beautiful to be adequately expressed in words."}
+  {
+    "w": "Liminal",
+    "m": "From Latin limen, “threshold.” Existing at a boundary between one place, state, or stage and another."
+  },
+  {
+    "w": "Saudade",
+    "m": "A Portuguese word for a deep, bittersweet longing for someone or something absent."
+  },
+  {
+    "w": "Petrichor",
+    "m": "The earthy smell after rain on dry ground; coined from Greek petra, “stone,” and ichor, the fluid of the gods."
+  },
+  {
+    "w": "Apricity",
+    "m": "An old English word for the warmth of the sun in winter."
+  },
+  {
+    "w": "Palimpsest",
+    "m": "From Greek palimpsēstos, “scraped again.” Something rewritten while traces of the earlier version remain."
+  },
+  {
+    "w": "Numinous",
+    "m": "From Latin numen, “divine will/presence.” Mysterious, spiritual, and awe-inspiring."
+  },
+  {
+    "w": "Susurrus",
+    "m": "From Latin susurrus, “whisper.” A soft murmuring or rustling sound."
+  },
+  {
+    "w": "Fernweh",
+    "m": "German: literally “far-sickness.” A longing for distant places."
+  },
+  {
+    "w": "Ephemeral",
+    "m": "From Greek ephēmeros, “lasting only a day.” Brief or short-lived."
+  },
+  {
+    "w": "Atavistic",
+    "m": "From Latin atavus, “ancestor.” Describing the reappearance of an older or ancestral trait or tendency."
+  },
+  {
+    "w": "Ineffable",
+    "m": "From Latin ineffabilis, “unutterable.” Too great or strange to be expressed adequately in words."
+  },
+  {
+    "w": "Serendipity",
+    "m": "Coined by Horace Walpole from The Three Princes of Serendip; a fortunate discovery made by chance."
+  },
+  {
+    "w": "Mellifluous",
+    "m": "From Latin mel, “honey,” + fluere, “to flow.” Pleasantly smooth and musical to hear."
+  },
+  {
+    "w": "Solace",
+    "m": "From Latin solacium, “comfort.” Relief or consolation in distress."
+  },
+  {
+    "w": "Evanescent",
+    "m": "From Latin evanescere, “to vanish away.” Fading or disappearing quickly."
+  },
+  {
+    "w": "Penumbra",
+    "m": "Latin paene, “almost,” + umbra, “shadow.” The partially shaded outer region of a shadow."
+  },
+  {
+    "w": "Reverie",
+    "m": "From French rêver, “to dream.” A state of dreamy, pleasantly lost thought."
+  },
+  {
+    "w": "Vestige",
+    "m": "From Latin vestigium, “footprint, trace.” A small remaining sign of something that once existed."
+  },
+  {
+    "w": "Lucid",
+    "m": "From Latin lucidus, “bright, clear.” Easy to understand; also vividly clear in thought or dreams."
+  },
+  {
+    "w": "Resonance",
+    "m": "From Latin resonare, “to sound again.” A quality that continues to echo, literally or emotionally."
+  },
+  {
+    "w": "Sonder",
+    "m": "A modern coined word for realizing that strangers have inner lives as complex as your own."
+  },
+  {
+    "w": "Vellichor",
+    "m": "A modern coined word for the strange wistfulness of used bookstores."
+  },
+  {
+    "w": "Auspicious",
+    "m": "From Latin auspicium, linked to observing birds for omens. Suggesting future success or good fortune."
+  },
+  {
+    "w": "Anachronism",
+    "m": "Greek ana, “back/again,” + chronos, “time.” Something placed in the wrong historical time."
+  },
+  {
+    "w": "Cathexis",
+    "m": "From Greek kathexis, “holding.” In psychology, the investment of emotional energy in a person or idea."
+  },
+  {
+    "w": "Eudaimonia",
+    "m": "Greek for human flourishing or living well; more than momentary happiness."
+  },
+  {
+    "w": "Kairos",
+    "m": "Greek for the right, critical, or opportune moment, contrasted with chronological time."
+  },
+  {
+    "w": "Aporia",
+    "m": "Greek for “without passage.” A state of puzzlement or doubt."
+  },
+  {
+    "w": "Nocturne",
+    "m": "From Latin nocturnus, “of the night.” A work—often musical—evoking nighttime."
+  },
+  {
+    "w": "Sempiternal",
+    "m": "From Latin sempiternus, “everlasting.” Eternal or apparently without end."
+  },
+  {
+    "w": "Incandescent",
+    "m": "From Latin incandescere, “to glow white.” Glowing with heat; figuratively brilliant or passionate."
+  },
+  {
+    "w": "Crepuscular",
+    "m": "From Latin crepusculum, “twilight.” Relating to twilight; also animals active at dawn and dusk."
+  },
+  {
+    "w": "Halcyon",
+    "m": "From Greek myth of the halcyon bird; calm, peaceful, and idyllic."
+  },
+  {
+    "w": "Aureate",
+    "m": "From Latin aureus, “golden.” Golden in color or richly ornate in expression."
+  },
+  {
+    "w": "Chiaroscuro",
+    "m": "Italian chiaro, “light,” + scuro, “dark.” Strong contrast between light and shadow."
+  },
+  {
+    "w": "Dépaysement",
+    "m": "French for the disorientation or refreshment of being outside one’s familiar surroundings."
+  },
+  {
+    "w": "Eunoia",
+    "m": "Greek for “beautiful thinking” or goodwill toward others."
+  },
+  {
+    "w": "Flâneur",
+    "m": "French: a leisurely urban wanderer who observes city life."
+  },
+  {
+    "w": "Hiraeth",
+    "m": "Welsh word for a deep longing for a home, time, or place that may never be recoverable."
+  },
+  {
+    "w": "Komorebi",
+    "m": "Japanese word for sunlight filtering through leaves."
+  },
+  {
+    "w": "Meraki",
+    "m": "Modern Greek usage: doing something with soul, care, or a part of yourself."
+  },
+  {
+    "w": "Mudita",
+    "m": "A Buddhist term for sympathetic joy—taking delight in another person’s good fortune."
+  },
+  {
+    "w": "Nostalgia",
+    "m": "Greek nostos, “return home,” + algos, “pain.” Originally the ache of longing for home."
+  },
+  {
+    "w": "Pareidolia",
+    "m": "Greek para, “beside,” + eidolon, “image.” Seeing meaningful patterns, like faces in clouds."
+  },
+  {
+    "w": "Quiddity",
+    "m": "From Latin quid, “what.” The essential nature or “whatness” of a thing."
+  },
+  {
+    "w": "Redolent",
+    "m": "From Latin redolere, “to emit a scent.” Strongly suggestive or fragrant of something."
+  },
+  {
+    "w": "Serein",
+    "m": "French word for fine rain falling from an apparently clear evening sky."
+  },
+  {
+    "w": "Syzygy",
+    "m": "From Greek syzygia, “union.” An alignment of celestial bodies, especially Sun, Earth, and Moon."
+  },
+  {
+    "w": "Taciturn",
+    "m": "From Latin tacitus, “silent.” Habitually quiet or sparing with words."
+  },
+  {
+    "w": "Umbrage",
+    "m": "From Latin umbra, “shadow.” Offense or annoyance at a perceived slight."
+  },
+  {
+    "w": "Verisimilitude",
+    "m": "From Latin verisimilis, “truth-like.” The appearance of being true or real."
+  },
+  {
+    "w": "Wanderlust",
+    "m": "German Wandern, “to hike/wander,” + Lust, “desire.” A strong urge to travel."
+  },
+  {
+    "w": "Zeitgeist",
+    "m": "German Zeit, “time,” + Geist, “spirit.” The defining mood or ideas of an era."
+  },
+  {
+    "w": "Lacuna",
+    "m": "Latin for “pool, hollow, gap.” A missing part, gap, or blank space."
+  },
+  {
+    "w": "Inchoate",
+    "m": "From Latin inchoare, “to begin.” Only partly formed or developed."
+  },
+  {
+    "w": "Mimesis",
+    "m": "Greek for imitation or representation, especially in art and literature."
+  },
+  {
+    "w": "Prosody",
+    "m": "From Greek prosōidia, “song sung to music.” The rhythm, stress, and intonation of speech or verse."
+  },
+  {
+    "w": "Anamnesis",
+    "m": "Greek for “recollection.” The act of remembering; in medicine, a patient’s history."
+  },
+  {
+    "w": "Sublime",
+    "m": "From Latin sublimis, “high, elevated.” Awe-inspiring greatness beyond the ordinary."
+  },
+  {
+    "w": "Fugue",
+    "m": "From Latin fuga, “flight.” A musical form; also a state involving loss of awareness or identity."
+  }
 ];
-
 const facts = [
- "Octopuses have three hearts and blue blood.",
- "The atoms in your body were forged through processes that occurred in stars and stellar explosions long before Earth existed.",
- "A smell can trigger unusually vivid memories because olfactory pathways connect closely with brain regions involved in emotion and memory.",
- "Crows can recognize individual human faces and remember them for years.",
- "A day on Venus lasts longer than a year on Venus.",
- "Trees can exchange nutrients and chemical signals through underground fungal networks associated with their roots.",
- "Your skeleton is living tissue and is continually being broken down and rebuilt.",
- "Honey can remain edible for extraordinarily long periods when properly sealed because its chemistry makes microbial growth difficult.",
- "Some sea slugs can incorporate chloroplasts from algae they eat and temporarily use them inside their own bodies.",
- "The human brain consumes roughly one fifth of the body's energy despite representing only a small fraction of body mass.",
- "Cleopatra lived closer in time to the Moon landing than to the construction of the Great Pyramid of Giza.",
- "The Moon is slowly moving away from Earth by a few centimetres each year."
+  "Octopuses have three hearts, and their blood is blue because it uses copper-rich hemocyanin to carry oxygen.",
+  "A day on Venus is longer than a Venusian year.",
+  "The smallest bones in the human body are the ossicles in the middle ear.",
+  "Your left lung is smaller than your right lung to make room for the heart.",
+  "Crows can recognize individual human faces and remember them for years.",
+  "The Moon is slowly moving away from Earth by a few centimetres each year.",
+  "The atoms in your body include elements forged inside ancient stars.",
+  "Babies are born with more bones than adults because some fuse as they grow.",
+  "A smell can trigger vivid memories because olfactory pathways connect closely with brain regions involved in emotion and memory.",
+  "The Eiffel Tower can become slightly taller in hot weather because metal expands with heat.",
+  "Sharks existed before trees.",
+  "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid of Giza.",
+  "Bananas are berries botanically, while strawberries are not.",
+  "A group of flamingos is sometimes called a flamboyance.",
+  "Wombat droppings are cube-shaped.",
+  "Sea otters sometimes hold hands while resting so they do not drift apart.",
+  "The human brain uses roughly one fifth of the body's energy at rest.",
+  "The cornea has no blood vessels; it receives oxygen largely from the air and tears.",
+  "The word “muscle” comes from Latin musculus, literally “little mouse,” because flexing muscles reminded Romans of mice moving under skin.",
+  "The fingerprints of koalas can look remarkably similar to human fingerprints.",
+  "Some turtles can breathe through specialized tissues near their rear end while underwater.",
+  "The mantis shrimp can detect forms of polarized light that humans cannot see.",
+  "There are more possible arrangements of a standard deck of 52 cards than there are estimated atoms on Earth.",
+  "A teaspoon of healthy soil can contain billions of microorganisms.",
+  "The average cloud can weigh hundreds of thousands of kilograms because of the water droplets it contains.",
+  "The blue whale is the largest animal known to have ever lived.",
+  "A hummingbird can fly backward.",
+  "Some bamboo species can grow astonishingly fast—up to around a metre in a day under ideal conditions.",
+  "The human body replaces much of its outer skin roughly every month.",
+  "Lightning can heat the air around it to temperatures hotter than the surface of the Sun.",
+  "A snail can have thousands of tiny tooth-like structures on a ribbon-shaped organ called a radula.",
+  "There are lakes hidden beneath Antarctica's ice sheet.",
+  "Saturn would float in a sufficiently large body of water because its average density is lower than water.",
+  "Some frogs can survive partial freezing during winter and thaw again in spring.",
+  "A full rotation of Mercury takes about 59 Earth days.",
+  "The word “salary” is related to Latin sal, meaning salt, though the popular claim that Roman soldiers were literally paid in salt is oversimplified.",
+  "The dot over a lowercase i or j is called a tittle.",
+  "A bolt of lightning can contain enough energy to briefly power many homes, though capturing it is impractical.",
+  "The tiny grooves on your tongue are not your taste buds; taste buds sit inside papillae and other structures.",
+  "Earth's core is roughly as hot as the surface of the Sun.",
+  "Some fungi create vast underground networks that can span large areas.",
+  "A giraffe and a human usually have the same number of neck vertebrae: seven.",
+  "The oldest known living trees are thousands of years old.",
+  "The word “robot” comes from the Czech robota, meaning forced labor or drudgery.",
+  "Butterflies taste partly through receptors on their feet.",
+  "Dolphins use signature whistles that function somewhat like individual names.",
+  "The heart of a blue whale can weigh well over 100 kilograms.",
+  "Mars has the largest known volcano in the solar system, Olympus Mons.",
+  "Some metals, including gallium, can melt in your hand.",
+  "A day on Earth has gradually become longer over geological time as the Moon affects Earth's rotation.",
+  "The letter ampersand (&) developed from a ligature of the Latin word et, meaning “and.”",
+  "The word “quarantine” comes from the Italian quaranta giorni, “forty days.”",
+  "The Great Wall of China is not reliably visible from the Moon with the naked eye.",
+  "Cats cannot taste sweetness the way humans do because they lack a functional sweet-taste receptor.",
+  "The human nose can distinguish an enormous number of odor combinations.",
+  "The word “candidate” comes from Latin candidus, “white,” because Roman office-seekers wore whitened togas.",
+  "A single bolt of lightning can stretch for many kilometres.",
+  "Pineapples are multiple fruits formed from many flowers fusing together.",
+  "The oldest known written recipes come from ancient Mesopotamia.",
+  "The name “Bluetooth” comes from Harald Bluetooth, a 10th-century Scandinavian king.",
+  "Some birds can see ultraviolet wavelengths invisible to humans.",
+  "An astronaut can become slightly taller in space as the spine decompresses.",
+  "The Mariana Trench is deeper than Mount Everest is tall.",
+  "The word “clue” originally referred to a ball of thread—like the thread used to escape a labyrinth in Greek myth.",
+  "Scotland's national animal is the unicorn.",
+  "Jellyfish have existed for hundreds of millions of years, predating dinosaurs.",
+  "A leap year exists because Earth's orbit around the Sun is not exactly 365 days.",
+  "Some trees can communicate stress through airborne chemical signals that affect nearby plants.",
+  "Your body contains enough iron to make a small nail, though it is distributed in compounds like hemoglobin.",
+  "The world's largest desert is Antarctica, because deserts are defined by low precipitation, not heat.",
+  "The word “nightmare” once referred to a supernatural being believed to sit on a sleeper's chest.",
+  "A solar day on Mercury lasts about 176 Earth days.",
+  "The average adult human skeleton makes up roughly 12–15% of body weight.",
+  "The planet Uranus rotates on its side compared with most other planets.",
+  "Owls cannot move their eyes much inside their sockets, so they turn their heads instead.",
+  "The English word “window” comes from Old Norse vindauga, literally “wind-eye.”",
+  "Coral reefs are built by animals, not plants.",
+  "A narwhal's tusk is actually an elongated tooth.",
+  "The platypus is one of the few mammals that lays eggs.",
+  "The name “Google” was inspired by “googol,” the number 1 followed by 100 zeros."
 ];
-
 const prompts = [
- "Write about a house that remembers everyone who has ever lived inside it.",
- "Describe someone entirely through the things they leave on the kitchen counter.",
- "Write about a smell that belongs to a place you can no longer return to.",
- "Begin: 'Nobody in the family agrees about what happened that summer.'",
- "Write about hunger without mentioning food.",
- "Describe a woman realizing she has become someone her younger self would not recognize.",
- "Write about an ordinary object that survives three generations of a family.",
- "Begin with someone hearing their name spoken in an empty room.",
- "Write about motherhood as if it were a country someone immigrated to.",
- "Describe grief without using the words grief, death, loss, sad or missing.",
- "Write about the exact moment a childhood memory becomes unreliable.",
- "Begin: 'The first lie my mother ever told me was beautiful.'"
+  "Write about a house that remembers everyone who has ever lived inside it without using the word “memory.”",
+  "Describe a child misunderstanding an adult secret in fewer than 300 words.",
+  "Begin with a person remembering a childhood place incorrectly without using any dialogue.",
+  "Imagine a woman discovering something written in the margin of an old book and let the final sentence change what the reader thinks happened.",
+  "Write a scene where a celebration where one empty chair changes the entire room in second person.",
+  "Tell the story of an old voicemail that was never deleted without explaining what the character is feeling.",
+  "Write one page about a family story that changes depending on who tells it and include one object that appears twice with a different meaning.",
+  "Write from the point of view of a room that feels smaller every time someone returns to it and make the most important detail seem insignificant at first.",
+  "Create a scene around the first object packed before leaving a country without naming the central relationship.",
+  "Write about a child who believes an adult superstition literally with one sentence that is only three words long.",
+  "Describe a song that belongs so strongly to one year that hearing it feels like time travel using only sensory details.",
+  "Begin with a family home described entirely through sounds as if it were a confession.",
+  "Imagine a woman who realizes she has become someone her younger self would not recognize without using the word “memory.”",
+  "Write a scene where someone who keeps a box they have not opened in fifteen years in fewer than 300 words.",
+  "Tell the story of a lie that was originally told out of love without using any dialogue.",
+  "Write one page about a person trying to recreate a meal they have not tasted since childhood and let the final sentence change what the reader thinks happened.",
+  "Write from the point of view of a photograph taken five minutes before everything changed in second person.",
+  "Create a scene around a small act of kindness that is not understood until years later without explaining what the character is feeling.",
+  "Write about a photograph with one person nobody talks about anymore and include one object that appears twice with a different meaning.",
+  "Describe a letter addressed to a version of yourself that no longer exists and make the most important detail seem insignificant at first.",
+  "Begin with a place that exists perfectly in memory but not anymore in real life without naming the central relationship.",
+  "Imagine someone realizing the story they were told about themselves is incomplete with one sentence that is only three words long.",
+  "Write a scene where someone learning the true origin of a nickname using only sensory details.",
+  "Tell the story of a smell that belongs to a place you can no longer return to as if it were a confession.",
+  "Write one page about a phone call that arrives twenty years too late without using the word “memory.”",
+  "Write from the point of view of a family recipe whose measurements are all described by memory instead of numbers in fewer than 300 words.",
+  "Create a scene around a conversation that only becomes important years later without using any dialogue.",
+  "Write about a person who recognizes a stranger's gesture as something from their own family and let the final sentence change what the reader thinks happened.",
+  "Describe a character whose strongest memory is a color in second person.",
+  "Begin with an ordinary object that survives three generations without explaining what the character is feeling.",
+  "Imagine a person hearing their name spoken in an empty room and include one object that appears twice with a different meaning.",
+  "Write a scene where the last object unpacked after arriving somewhere new and make the most important detail seem insignificant at first.",
+  "Tell the story of the sound of someone arriving home without naming the central relationship.",
+  "Write one page about someone cleaning out a drawer and finding evidence of a forgotten version of themselves with one sentence that is only three words long.",
+  "Write from the point of view of a mother and daughter remembering the same afternoon differently using only sensory details.",
+  "Create a scene around a kitchen after everyone has gone to bed as if it were a confession.",
+  "Write about a mother noticing the exact moment her child no longer needs help with something without using the word “memory.”",
+  "Describe an inherited habit nobody realizes was inherited in fewer than 300 words.",
+  "Begin with a family member remembered differently by every generation without using any dialogue.",
+  "Imagine a character who can remember every goodbye but none of the first meetings and let the final sentence change what the reader thinks happened.",
+  "Write a scene where a house that remembers everyone who has ever lived inside it in second person.",
+  "Tell the story of a child misunderstanding an adult secret without explaining what the character is feeling.",
+  "Write one page about a person remembering a childhood place incorrectly and include one object that appears twice with a different meaning.",
+  "Write from the point of view of a woman discovering something written in the margin of an old book and make the most important detail seem insignificant at first.",
+  "Create a scene around a celebration where one empty chair changes the entire room without naming the central relationship.",
+  "Write about an old voicemail that was never deleted with one sentence that is only three words long.",
+  "Describe a family story that changes depending on who tells it using only sensory details.",
+  "Begin with a room that feels smaller every time someone returns to it as if it were a confession.",
+  "Imagine the first object packed before leaving a country without using the word “memory.”",
+  "Write a scene where a child who believes an adult superstition literally in fewer than 300 words.",
+  "Tell the story of a song that belongs so strongly to one year that hearing it feels like time travel without using any dialogue.",
+  "Write one page about a family home described entirely through sounds and let the final sentence change what the reader thinks happened.",
+  "Write from the point of view of a woman who realizes she has become someone her younger self would not recognize in second person.",
+  "Create a scene around someone who keeps a box they have not opened in fifteen years without explaining what the character is feeling.",
+  "Write about a lie that was originally told out of love and include one object that appears twice with a different meaning.",
+  "Describe a person trying to recreate a meal they have not tasted since childhood and make the most important detail seem insignificant at first.",
+  "Begin with a photograph taken five minutes before everything changed without naming the central relationship.",
+  "Imagine a small act of kindness that is not understood until years later with one sentence that is only three words long.",
+  "Write a scene where a photograph with one person nobody talks about anymore using only sensory details.",
+  "Tell the story of a letter addressed to a version of yourself that no longer exists as if it were a confession.",
+  "Write one page about a place that exists perfectly in memory but not anymore in real life without using the word “memory.”",
+  "Write from the point of view of someone realizing the story they were told about themselves is incomplete in fewer than 300 words.",
+  "Create a scene around someone learning the true origin of a nickname without using any dialogue.",
+  "Write about a smell that belongs to a place you can no longer return to and let the final sentence change what the reader thinks happened.",
+  "Describe a phone call that arrives twenty years too late in second person.",
+  "Begin with a family recipe whose measurements are all described by memory instead of numbers without explaining what the character is feeling.",
+  "Imagine a conversation that only becomes important years later and include one object that appears twice with a different meaning.",
+  "Write a scene where a person who recognizes a stranger's gesture as something from their own family and make the most important detail seem insignificant at first.",
+  "Tell the story of a character whose strongest memory is a color without naming the central relationship.",
+  "Write one page about an ordinary object that survives three generations with one sentence that is only three words long.",
+  "Write from the point of view of a person hearing their name spoken in an empty room using only sensory details.",
+  "Create a scene around the last object unpacked after arriving somewhere new as if it were a confession.",
+  "Write about the sound of someone arriving home without using the word “memory.”",
+  "Describe someone cleaning out a drawer and finding evidence of a forgotten version of themselves in fewer than 300 words.",
+  "Begin with a mother and daughter remembering the same afternoon differently without using any dialogue.",
+  "Imagine a kitchen after everyone has gone to bed and let the final sentence change what the reader thinks happened.",
+  "Write a scene where a mother noticing the exact moment her child no longer needs help with something in second person.",
+  "Tell the story of an inherited habit nobody realizes was inherited without explaining what the character is feeling.",
+  "Write one page about a family member remembered differently by every generation and include one object that appears twice with a different meaning.",
+  "Write from the point of view of a character who can remember every goodbye but none of the first meetings and make the most important detail seem insignificant at first.",
+  "Create a scene around a house that remembers everyone who has ever lived inside it without naming the central relationship.",
+  "Write about a child misunderstanding an adult secret with one sentence that is only three words long.",
+  "Describe a person remembering a childhood place incorrectly using only sensory details.",
+  "Begin with a woman discovering something written in the margin of an old book as if it were a confession.",
+  "Imagine a celebration where one empty chair changes the entire room without using the word “memory.”",
+  "Write a scene where an old voicemail that was never deleted in fewer than 300 words.",
+  "Tell the story of a family story that changes depending on who tells it without using any dialogue.",
+  "Write one page about a room that feels smaller every time someone returns to it and let the final sentence change what the reader thinks happened.",
+  "Write from the point of view of the first object packed before leaving a country in second person.",
+  "Create a scene around a child who believes an adult superstition literally without explaining what the character is feeling.",
+  "Write about a song that belongs so strongly to one year that hearing it feels like time travel and include one object that appears twice with a different meaning.",
+  "Describe a family home described entirely through sounds and make the most important detail seem insignificant at first.",
+  "Begin with a woman who realizes she has become someone her younger self would not recognize without naming the central relationship.",
+  "Imagine someone who keeps a box they have not opened in fifteen years with one sentence that is only three words long.",
+  "Write a scene where a lie that was originally told out of love using only sensory details.",
+  "Tell the story of a person trying to recreate a meal they have not tasted since childhood as if it were a confession.",
+  "Write one page about a photograph taken five minutes before everything changed without using the word “memory.”",
+  "Write from the point of view of a small act of kindness that is not understood until years later in fewer than 300 words.",
+  "Create a scene around a photograph with one person nobody talks about anymore without using any dialogue.",
+  "Write about a letter addressed to a version of yourself that no longer exists and let the final sentence change what the reader thinks happened.",
+  "Describe a place that exists perfectly in memory but not anymore in real life in second person.",
+  "Begin with someone realizing the story they were told about themselves is incomplete without explaining what the character is feeling.",
+  "Imagine someone learning the true origin of a nickname and include one object that appears twice with a different meaning.",
+  "Write a scene where a smell that belongs to a place you can no longer return to and make the most important detail seem insignificant at first.",
+  "Tell the story of a phone call that arrives twenty years too late without naming the central relationship.",
+  "Write one page about a family recipe whose measurements are all described by memory instead of numbers with one sentence that is only three words long.",
+  "Write from the point of view of a conversation that only becomes important years later using only sensory details.",
+  "Create a scene around a person who recognizes a stranger's gesture as something from their own family as if it were a confession.",
+  "Write about a character whose strongest memory is a color without using the word “memory.”",
+  "Describe an ordinary object that survives three generations in fewer than 300 words.",
+  "Begin with a person hearing their name spoken in an empty room without using any dialogue.",
+  "Imagine the last object unpacked after arriving somewhere new and let the final sentence change what the reader thinks happened.",
+  "Write a scene where the sound of someone arriving home in second person.",
+  "Tell the story of someone cleaning out a drawer and finding evidence of a forgotten version of themselves without explaining what the character is feeling.",
+  "Write one page about a mother and daughter remembering the same afternoon differently and include one object that appears twice with a different meaning.",
+  "Write from the point of view of a kitchen after everyone has gone to bed and make the most important detail seem insignificant at first.",
+  "Create a scene around a mother noticing the exact moment her child no longer needs help with something without naming the central relationship.",
+  "Write about an inherited habit nobody realizes was inherited with one sentence that is only three words long.",
+  "Describe a family member remembered differently by every generation using only sensory details.",
+  "Begin with a character who can remember every goodbye but none of the first meetings as if it were a confession.",
+  "Imagine a house that remembers everyone who has ever lived inside it without using the word “memory.”",
+  "Write a scene where a child misunderstanding an adult secret in fewer than 300 words.",
+  "Tell the story of a person remembering a childhood place incorrectly without using any dialogue.",
+  "Write one page about a woman discovering something written in the margin of an old book and let the final sentence change what the reader thinks happened.",
+  "Write from the point of view of a celebration where one empty chair changes the entire room in second person.",
+  "Create a scene around an old voicemail that was never deleted without explaining what the character is feeling.",
+  "Write about a family story that changes depending on who tells it and include one object that appears twice with a different meaning.",
+  "Describe a room that feels smaller every time someone returns to it and make the most important detail seem insignificant at first.",
+  "Begin with the first object packed before leaving a country without naming the central relationship.",
+  "Imagine a child who believes an adult superstition literally with one sentence that is only three words long.",
+  "Write a scene where a song that belongs so strongly to one year that hearing it feels like time travel using only sensory details.",
+  "Tell the story of a family home described entirely through sounds as if it were a confession.",
+  "Write one page about a woman who realizes she has become someone her younger self would not recognize without using the word “memory.”",
+  "Write from the point of view of someone who keeps a box they have not opened in fifteen years in fewer than 300 words.",
+  "Create a scene around a lie that was originally told out of love without using any dialogue.",
+  "Write about a person trying to recreate a meal they have not tasted since childhood and let the final sentence change what the reader thinks happened.",
+  "Describe a photograph taken five minutes before everything changed in second person.",
+  "Begin with a small act of kindness that is not understood until years later without explaining what the character is feeling.",
+  "Imagine a photograph with one person nobody talks about anymore and include one object that appears twice with a different meaning.",
+  "Write a scene where a letter addressed to a version of yourself that no longer exists and make the most important detail seem insignificant at first.",
+  "Tell the story of a place that exists perfectly in memory but not anymore in real life without naming the central relationship.",
+  "Write one page about someone realizing the story they were told about themselves is incomplete with one sentence that is only three words long.",
+  "Write from the point of view of someone learning the true origin of a nickname using only sensory details.",
+  "Create a scene around a smell that belongs to a place you can no longer return to as if it were a confession.",
+  "Write about a phone call that arrives twenty years too late without using the word “memory.”",
+  "Describe a family recipe whose measurements are all described by memory instead of numbers in fewer than 300 words.",
+  "Begin with a conversation that only becomes important years later without using any dialogue.",
+  "Imagine a person who recognizes a stranger's gesture as something from their own family and let the final sentence change what the reader thinks happened.",
+  "Write a scene where a character whose strongest memory is a color in second person.",
+  "Tell the story of an ordinary object that survives three generations without explaining what the character is feeling.",
+  "Write one page about a person hearing their name spoken in an empty room and include one object that appears twice with a different meaning.",
+  "Write from the point of view of the last object unpacked after arriving somewhere new and make the most important detail seem insignificant at first.",
+  "Create a scene around the sound of someone arriving home without naming the central relationship.",
+  "Write about someone cleaning out a drawer and finding evidence of a forgotten version of themselves with one sentence that is only three words long.",
+  "Describe a mother and daughter remembering the same afternoon differently using only sensory details.",
+  "Begin with a kitchen after everyone has gone to bed as if it were a confession.",
+  "Imagine a mother noticing the exact moment her child no longer needs help with something without using the word “memory.”",
+  "Write a scene where an inherited habit nobody realizes was inherited in fewer than 300 words.",
+  "Tell the story of a family member remembered differently by every generation without using any dialogue.",
+  "Write one page about a character who can remember every goodbye but none of the first meetings and let the final sentence change what the reader thinks happened.",
+  "Write from the point of view of a house that remembers everyone who has ever lived inside it in second person.",
+  "Create a scene around a child misunderstanding an adult secret without explaining what the character is feeling.",
+  "Write about a person remembering a childhood place incorrectly and include one object that appears twice with a different meaning.",
+  "Describe a woman discovering something written in the margin of an old book and make the most important detail seem insignificant at first.",
+  "Begin with a celebration where one empty chair changes the entire room without naming the central relationship.",
+  "Imagine an old voicemail that was never deleted with one sentence that is only three words long.",
+  "Write a scene where a family story that changes depending on who tells it using only sensory details.",
+  "Tell the story of a room that feels smaller every time someone returns to it as if it were a confession.",
+  "Write one page about the first object packed before leaving a country without using the word “memory.”",
+  "Write from the point of view of a child who believes an adult superstition literally in fewer than 300 words.",
+  "Create a scene around a song that belongs so strongly to one year that hearing it feels like time travel without using any dialogue.",
+  "Write about a family home described entirely through sounds and let the final sentence change what the reader thinks happened.",
+  "Describe a woman who realizes she has become someone her younger self would not recognize in second person.",
+  "Begin with someone who keeps a box they have not opened in fifteen years without explaining what the character is feeling.",
+  "Imagine a lie that was originally told out of love and include one object that appears twice with a different meaning.",
+  "Write a scene where a person trying to recreate a meal they have not tasted since childhood and make the most important detail seem insignificant at first.",
+  "Tell the story of a photograph taken five minutes before everything changed without naming the central relationship.",
+  "Write one page about a small act of kindness that is not understood until years later with one sentence that is only three words long.",
+  "Write from the point of view of a photograph with one person nobody talks about anymore using only sensory details.",
+  "Create a scene around a letter addressed to a version of yourself that no longer exists as if it were a confession."
 ];
-
 const actions = [
- "Make a coffee and drink at least half of it somewhere other than where you normally sit.",
- "Go outside for ten minutes without needing the walk to accomplish anything.",
- "Read five pages of something you actually want to read.",
- "Take one photograph of something ordinary that looks beautiful today.",
- "Put on a song you haven't deliberately listened to in years.",
- "Write one paragraph. It doesn't have to become anything.",
- "Spend ten minutes doing something with absolutely no productive value.",
- "Learn the name of something you've seen a hundred times but never identified.",
- "Leave your phone somewhere else for fifteen minutes.",
- "Make something with your hands today.",
- "Go somewhere by a slightly different route.",
- "Notice the sky before the day is over."
+  "Take a 10-minute walk without headphones.",
+  "Make a coffee or tea and drink it somewhere you do not normally sit. Do it slowly.",
+  "Read five pages of something you actually want to read. No multitasking.",
+  "Take one photograph of something ordinary that looks beautiful today. Do not turn it into a productivity project.",
+  "Listen to one entire song without doing anything else. Stop when the timer ends.",
+  "Write one paragraph that does not need to become anything. Notice how it feels, not whether you did it perfectly.",
+  "Spend ten minutes doing something with absolutely no productive value.",
+  "Learn the name of something you have seen many times but never identified. Do it slowly.",
+  "Leave your phone in another room for fifteen minutes. No multitasking.",
+  "Make something with your hands. Do not turn it into a productivity project.",
+  "Take a slightly different route somewhere familiar. Stop when the timer ends.",
+  "Look at the sky long enough to notice three separate details. Notice how it feels, not whether you did it perfectly.",
+  "Drink a full glass of water before your next coffee.",
+  "Stretch your neck, shoulders, and back for two minutes. Do it slowly.",
+  "Text someone simply because you thought of them. No multitasking.",
+  "Delete ten screenshots you no longer need. Do not turn it into a productivity project.",
+  "Put one object back where it actually belongs. Stop when the timer ends.",
+  "Write down one idea you do not want to lose. Notice how it feels, not whether you did it perfectly.",
+  "Step outside for five minutes just to feel the weather.",
+  "Eat one snack or meal without looking at a screen. Do it slowly.",
+  "Do the smallest possible version of something you have been avoiding. No multitasking.",
+  "Look through five old photos and stop at the one that surprises you. Do not turn it into a productivity project.",
+  "Read one poem. Stop when the timer ends.",
+  "Learn one new word in another language. Notice how it feels, not whether you did it perfectly.",
+  "Stand in sunlight for a few minutes if the weather allows.",
+  "Listen to a song from a year you remember vividly. Do it slowly.",
+  "Write down three things you noticed today. No multitasking.",
+  "Spend five minutes tidying one tiny area, not an entire room. Do not turn it into a productivity project.",
+  "Send a voice note instead of a text. Stop when the timer ends.",
+  "Take one slow breath before opening your next app. Notice how it feels, not whether you did it perfectly."
 ];
-
 const questions = [
- "What part of your life would surprise the person you were ten years ago?",
- "Which memory of yours feels more like a dream than something that actually happened?",
- "What have you changed your mind about in the last five years?",
- "What ordinary thing from your childhood would you give anything to experience once more?",
- "When do you feel most like yourself?",
- "What are you currently becoming better at without noticing?",
- "What do you hope never becomes ordinary to you?",
- "What did you once think adulthood would feel like?",
- "Which version of yourself do you understand differently now?",
- "What is something you inherited that isn't an object?",
- "What are you keeping simply because you've always kept it?",
- "If today became a memory you kept forever, what detail would you want to remember?"
+  "What part of your life would surprise the person you were ten years ago?",
+  "Which memory feels more like a dream than something that actually happened?",
+  "What have you changed your mind about in the last five years?",
+  "What ordinary thing from childhood would you love to experience once more?",
+  "When do you feel most like yourself?",
+  "What are you becoming better at without noticing?",
+  "What do you hope never becomes ordinary to you?",
+  "What did you once think adulthood would feel like?",
+  "Which version of yourself do you understand differently now?",
+  "What is something you inherited that is not an object?",
+  "What are you keeping simply because you have always kept it?",
+  "If today became a memory you kept forever, what detail would you want to remember?",
+  "What do you miss that you did not realize mattered at the time?",
+  "What are you currently outgrowing?",
+  "What small thing makes you feel disproportionately happy?",
+  "Which place has shaped you more than you realized?",
+  "What belief did your younger self hold with absolute certainty?",
+  "What do you know now that you could not have understood five years ago?",
+  "Which ordinary routine would you miss if it disappeared tomorrow?",
+  "What are you protecting your time from lately?",
+  "What feels like home to you now?",
+  "What is a question you wish people asked you more often?",
+  "What is something you want to become better at noticing?",
+  "Which part of your current life once felt impossible?",
+  "What are you pretending not to know?",
+  "What do you want to remember about this season of your life?",
+  "What have you stopped apologizing for?",
+  "What kind of beauty do you notice first?",
+  "What do you wish you had photographed?",
+  "Which sound instantly takes you somewhere else?",
+  "What are you still learning how to receive?",
+  "What did someone teach you without ever explicitly teaching it?",
+  "Which object in your home tells the best story?",
+  "What is one thing you would like your future self to thank you for?",
+  "What do you do differently when nobody is watching?",
+  "Which part of your personality came from survival and which came from joy?",
+  "What do you hope your child remembers about ordinary days?",
+  "What do you think your home smells like to someone who does not live there?",
+  "What does your current life contain that your younger self wanted badly?",
+  "What are you making harder than it needs to be?"
 ];
-
 const wildcards = [
- "Find the oldest photograph on your phone that you haven't looked at recently.",
- "Look up the etymology of a word you use all the time.",
- "Take a picture from exactly where you're sitting.",
- "Listen to a song you loved when you were seventeen.",
- "Write down one sentence you overhear today.",
- "Find out what phase the Moon is in tonight.",
- "Take a photograph of something that won't exist exactly like this a year from now.",
- "Learn one completely useless fact.",
- "Write three sentences beginning with 'I remember…'",
- "Look closely at something you've stopped noticing.",
- "Put on headphones and listen to one entire song without doing anything else.",
- "Open a book to a random page and keep the first sentence that catches you."
+  "Find the oldest photograph on your phone that you have not looked at recently.",
+  "Look up the etymology of a word you use all the time.",
+  "Take a picture from exactly where you are sitting.",
+  "Listen to a song you loved when you were seventeen.",
+  "Write down one sentence you overhear today.",
+  "Find out what phase the Moon is in tonight.",
+  "Take a photograph of something that will not exist exactly like this a year from now.",
+  "Learn one completely useless fact.",
+  "Write three sentences beginning with “I remember…”",
+  "Look closely at something you have stopped noticing.",
+  "Open a book to a random page and keep the first sentence that catches you.",
+  "Find a word in another language for a feeling English does not name neatly.",
+  "Take a photo of the light in your house right now.",
+  "Ask someone older than you what they were doing at your age.",
+  "Find the oldest object in the room.",
+  "Choose one object near you and write its imaginary biography.",
+  "Google the history of a food you eat all the time.",
+  "Listen to a song in a language you do not speak.",
+  "Find a painting you have never seen before and look at it for one full minute.",
+  "Write down the first memory that comes to mind when you hear the word “summer.”",
+  "Learn the name of one constellation visible this season.",
+  "Look up what was happening in the world on the day you were born.",
+  "Find one tiny thing you would have missed if you were in a hurry.",
+  "Choose a random year from your life and find one song released that year.",
+  "Take a photo of something with an interesting shadow.",
+  "Read the Wikipedia page for something completely unrelated to your work.",
+  "Write one sentence that begins, “Nobody remembers that…”",
+  "Find an old note or message you forgot existed.",
+  "Look up the origin of your street’s name.",
+  "Notice one sound you normally filter out.",
+  "Pick a common object and learn who invented its modern form.",
+  "Look at a map and choose a place you know almost nothing about.",
+  "Find one plant outside and identify it.",
+  "Search for the earliest known use of a phrase you say often.",
+  "Write down one detail from today that would never make it into a photograph.",
+  "Choose a family recipe and write down everything you know about where it came from.",
+  "Find a poem that is shorter than ten lines.",
+  "Take a photo that contains no people.",
+  "Look up the scientific name of an animal you see often.",
+  "Find an object in your home made before you were born."
 ];
 
 const now = new Date();
 
 document.getElementById("date").textContent =
- now.toLocaleDateString("en-CA", {
-  weekday:"long",
-  month:"long",
-  day:"numeric"
- });
+  now.toLocaleDateString("en-CA", {
+    weekday: "long",
+    month: "long",
+    day: "numeric"
+  });
 
-const start = new Date(now.getFullYear(),0,0);
-const day = Math.floor((now-start)/(1000*60*60*24));
+const start = new Date(now.getFullYear(), 0, 0);
+const day = Math.floor((now - start) / (1000 * 60 * 60 * 24));
 
-const word = words[day % words.length];
+// Different multipliers and offsets make the full page combination
+// effectively unique throughout the year, even when individual pools cycle.
+const w = words[(day * 7 + 3) % words.length];
+const f = facts[(day * 11 + 5) % facts.length];
+const p = prompts[(day * 13 + 7) % prompts.length];
+const a = actions[(day * 17 + 9) % actions.length];
+const q = questions[(day * 19 + 11) % questions.length];
 
-document.getElementById("word").textContent = word.w;
-document.getElementById("meaning").textContent = word.m;
+document.getElementById("word").textContent = w.w;
+document.getElementById("meaning").textContent = w.m;
+document.getElementById("fact").textContent = f;
+document.getElementById("prompt").textContent = p;
+document.getElementById("action").textContent = a;
+document.getElementById("question").textContent = q;
 
-document.getElementById("fact").textContent =
- facts[(day+2)%facts.length];
+let wildIndex = (day * 23 + 13) % wildcards.length;
 
-document.getElementById("prompt").textContent =
- prompts[(day+4)%prompts.length];
-
-document.getElementById("action").textContent =
- actions[(day+6)%actions.length];
-
-document.getElementById("question").textContent =
- questions[(day+8)%questions.length];
-
-let wildIndex = (day+10)%wildcards.length;
-
-function showWildcard(){
- document.getElementById("wildcard").textContent =
- wildcards[wildIndex];
+function showWildcard() {
+  document.getElementById("wildcard").textContent = wildcards[wildIndex];
 }
 
-function anotherWildcard(){
- wildIndex = (wildIndex+1)%wildcards.length;
- showWildcard();
+function anotherWildcard() {
+  wildIndex = (wildIndex + 1) % wildcards.length;
+  showWildcard();
 }
 
 showWildcard();
-
 </script>
 </body>
 </html>
